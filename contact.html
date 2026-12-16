@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Marina DiPonio</title>
+<meta name="description" content="Tell me a little about what you're working on. I answer everything, usually within a day.">
+<link rel="canonical" href="https://marskies.github.io/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marina DiPonio">
+<meta property="og:title" content="Let's talk · Marina DiPonio">
+<meta property="og:description" content="Tell me a little about what you're working on.">
+<meta property="og:url" content="https://marskies.github.io/contact.html">
+<meta property="og:image" content="https://marskies.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://marskies.github.io/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+  <header class="top">
+    <a class="brand" href="index.html" aria-label="Marina DiPonio, home">
+      <img src="images/logo-header.png" alt="" width="74" height="26">
+      <span>Marina <em>DiPonio</em></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="contact-grid" tabindex="-1">
+
+    <section class="card contact-main" aria-labelledby="c-h">
+      <div class="heading-row">
+        <h1 id="c-h">Let's <span class="accent">talk</span></h1>
+        <svg class="squiggle" viewBox="0 0 120 22" aria-hidden="true"><path d="M3 15 C 13 15, 15 7, 25 7 C 35 7, 37 15, 47 15 C 57 15, 59 7, 69 7 C 79 7, 81 15, 91 15 C 101 15, 103 7, 113 7" fill="none" stroke="#8fd4d6" stroke-width="3" stroke-linecap="round" opacity="0.65"/></svg>
+      </div>
+      <p class="intro">Tell me a little about what you're working on. A few sentences is plenty. I answer everything, usually within a day.</p>
+
+      <form class="form" action="https://formspree.io/f/mwpznrlr" method="POST">
+        <input type="hidden" name="_subject" value="New message from marskies.github.io">
+        <div class="row">
+          <div class="field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@somewhere.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-topic">What's this about</label>
+          <select id="cf-topic" name="topic">
+            <option>A website or redesign</option>
+            <option>Brand and identity</option>
+            <option>Research or an audit</option>
+            <option>Contract or role</option>
+            <option>Just saying hi</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" rows="4" placeholder="What are you trying to figure out?" required></textarea>
+        </div>
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary" type="submit">Send it →</button>
+      </form>
+    </section>
+
+    <aside class="stack">
+      <section class="panel channels" aria-labelledby="ch-h">
+        <h2 id="ch-h">Or reach me directly</h2>
+        <a class="channel" href="mailto:marina@skymar.studio"><span><span class="lbl">Email</span><span class="val">marina@skymar.studio</span></span><span aria-hidden="true">→</span></a>
+        <a class="channel" href="https://www.linkedin.com/in/marinadiponio" target="_blank" rel="noopener"><span><span class="lbl">LinkedIn</span><span class="val">/marinadiponio</span></span><span aria-hidden="true">→</span></a>
+        <a class="channel" href="https://calendly.com/marinadiponio-proton/30min" target="_blank" rel="noopener"><span><span class="lbl">Calendly</span><span class="val">Book a 30 minute chat</span></span><span aria-hidden="true">→</span></a>
+        <a class="channel" href="https://www.behance.net/marinadiponio" target="_blank" rel="noopener"><span><span class="lbl">Behance</span><span class="val">/marinadiponio</span></span><span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="panel reasons" aria-labelledby="r-h">
+        <h2 id="r-h">Good reasons to write</h2>
+        <div class="reason"><span class="pill">Project work</span><p>A new site, a redesign, a landing page, or a brand that needs to match the business it belongs to.</p></div>
+        <div class="reason"><span class="pill">Contract or role</span><p>Web and product design, front-end build, research and accessibility audits.</p></div>
+        <div class="reason"><span class="pill">Coffee, or chai</span><p>Shop talk, a good research rabbit hole, or a question you think I'd enjoy.</p></div>
+      </section>
+    </aside>
+
+  </main>
+</div>
+</body>
+</html>
