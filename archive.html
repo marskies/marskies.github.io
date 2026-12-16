@@ -188,7 +188,6 @@
     <article class="wu-main"></article>
     <aside class="wu-side" aria-label="Quick stats, methods and tools"></aside>
   </div>
-  <p class="wu-foot"><a class="wu-full" href="#">Open as a full page</a></p>
 </dialog>
 <script>
 (function(){
@@ -207,7 +206,7 @@
 (function(){
   var dlg = document.getElementById('wu-dialog');
   if (!dlg || typeof dlg.showModal !== 'function' || !window.fetch || !window.DOMParser) return;
-  var main = dlg.querySelector('.wu-main'), side = dlg.querySelector('.wu-side'), full = dlg.querySelector('.wu-full');
+  var main = dlg.querySelector('.wu-main'), side = dlg.querySelector('.wu-side');
   var cache = {};
 
   function slug(href){ return href.replace(/\.html$/, ''); }
@@ -231,7 +230,6 @@
       var t = main.querySelector('.case-title');
       if (t){ t.id = 'wu-title'; dlg.setAttribute('aria-labelledby', 'wu-title'); }
       main.querySelectorAll('.chapter-tab').forEach(function(b){ b.type = 'button'; b.setAttribute('aria-pressed', b.classList.contains('on') ? 'true' : 'false'); });
-      full.href = href;
       if (!dlg.open){ dlg.showModal(); document.documentElement.classList.add('wu-open'); }
       dlg.scrollTop = 0;
       if (push) history.pushState({ wu: href }, '', '#' + slug(href));
